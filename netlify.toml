@@ -1,0 +1,9 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# live viewer links like /m/ABCDE-FGH23 open the same app page
+[[redirects]]
+  from = "/m/*"
+  to = "/index.html"
+  status = 200
